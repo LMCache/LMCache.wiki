@@ -1,0 +1,5 @@
+- Deprecated to use f-string in logger, instead use the formatted string.
+- Do not introduce vllm/sglang/trt-llm or any inference dependencies in lookupClient/lookupServer/cacheEngine/lmcacheManager/Backends/Connectors these is which under lmcacheManager.
+- Do not add too much log by default.
+- Add metrics use lambda way as possible as you can.
+- Add UT/Docs to a feature PR.
